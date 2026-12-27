@@ -54,9 +54,9 @@ status:      building, automating & breaking things (ethically)
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,java,spring,py,django,kubernetes,docker,linux,neovim,git&perline=8&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,java,spring,py,django,kubernetes,docker,linux,neovim,git&perline=8&theme=light" />
-    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,java,spring,py,django,kubernetes,docker,linux,neovim,git&perline=8&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,nodejs,java,spring,py,django,kubernetes,docker,linux,bash,windows,neovim,git&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,nodejs,java,spring,py,django,kubernetes,docker,linux,bash,windows,neovim,git&perline=10&theme=light" />
+    <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css,nodejs,java,spring,py,django,kubernetes,docker,linux,bash,windows,neovim,git&perline=10&theme=dark" />
   </picture>
 </p>
 
@@ -79,11 +79,11 @@ Starting Nmap 7.95 ( https://nmap.org )
 Host is up (0.00013s latency).
 
 PORT      STATE SERVICE   VERSION
-80/tcp    open  frontend  React, Next.js, Tailwind CSS, TypeScript
+80/tcp    open  frontend  React, Next.js, Tailwind CSS, TypeScript, JS
 443/tcp   open  security  Burp Suite, Ghidra, Gobuster, OSINT, Networking
 6443/tcp  open  devops    Kubernetes (k8s), Docker, Cloud, CI/CD
-8080/tcp  open  backend   Java, Spring Boot, Python, Django
-9090/tcp  open  env       Linux, Neovim, Git
+8080/tcp  open  backend   Node.js, Java, Spring Boot, Python, Django
+9090/tcp  open  env       Linux, Bash/Shell, Windows, Neovim, Git
 11434/tcp open  ai        LLMs, Agents, Automation
 
 Nmap done: 1 IP address (1 host up) scanned
